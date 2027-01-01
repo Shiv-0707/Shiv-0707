@@ -26,7 +26,6 @@ FEATURED PROJECTS
 - Task Management API with FastAPI: https://github.com/Shiv-0707/task-management-api-fastapi
 - Real-Time Chat App: https://github.com/Shiv-0707/real-time-chat-app
 - PDF Report Generator: https://github.com/Shiv-0707/pdf-report-generator
-- Portfolio: https://github.com/Shiv-0707/PORTFOLIO
 
 CONNECT
 
